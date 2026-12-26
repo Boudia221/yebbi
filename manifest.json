@@ -1,0 +1,15 @@
+{
+  "name": "Yebbi",
+  "short_name": "Yebbi",
+  "description": "Livraison et déménagement au Sénégal",
+  "lang": "fr",
+  "id": "/yebbi/",
+  "start_url": "/yebbi/",
+  "scope": "/yebbi/",
+  "display": "standalone",
+  "background_color": "#fffaf0",
+  "theme_color": "#ffd21c",
+  "icons": [
+    { "src": "icone.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
