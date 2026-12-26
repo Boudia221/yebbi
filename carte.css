@@ -1,0 +1,10 @@
+/* Carte avec les rues */
+.map{position:relative;isolation:isolate}.map .fond{position:absolute;inset:0;opacity:0;pointer-events:none}.map .fond.ok{opacity:1;pointer-events:auto}
+.map .fond svg,.zone svg{width:auto;display:inline}.leaflet-container{font:inherit;font-size:12px;background:#e9e4d8}.leaflet-container a{color:#1238d6}.leaflet-bar a{color:#15140f!important}
+.signe{border-radius:50%}.signe.dep{background:#fff;border:6px solid #1238d6;box-shadow:0 0 0 2px #fff}.signe.arr{background:#c42a12;border:3px solid #fff;border-radius:4px;box-shadow:0 1px 4px #0006}
+.signe.libre{background:#15140f;border:3px solid #ffd21c}.signe.cond{display:grid;place-items:center;background:#ffd21c;color:#15140f;border:3px solid #15140f;box-shadow:0 2px 8px #0007}.map .fond .signe.cond svg{width:30px;display:block}
+#choix{position:fixed;inset:0;z-index:20;display:grid;grid-template-rows:auto 1fr auto;background:var(--bg);color:var(--ink)}#choix header{background:var(--y);color:var(--k);padding:14px 16px}#choix header b{font-size:21px;font-weight:800}
+.plan{position:relative;isolation:isolate;min-height:0}.zone{position:absolute;inset:0}.pointe{position:absolute;z-index:1000;left:50%;top:50%;width:40px;height:52px;transform:translate(-50%,-96%);pointer-events:none;filter:drop-shadow(0 2px 3px #0006)}
+#choix footer{display:flex;flex-wrap:wrap;gap:10px;padding:12px 16px}#choix footer .g{flex:1 1 100%;order:-1}#choix footer button:not(.g){flex:1}#toast{z-index:30}
+.map{height:clamp(240px,62vw,380px)}.map>svg{height:100%}
+.btn.jaune{background:var(--y);color:var(--k);border:0;min-height:58px;font-weight:800;font-size:18px}
