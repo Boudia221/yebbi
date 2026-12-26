@@ -1,3 +1,12 @@
+// Connexion : clavier complet, car un administrateur tape des lettres
+(() => {
+  const app = document.getElementById('app');
+  const clavier = () => app.querySelectorAll('input[type="password"][inputmode]').forEach(c => {
+    if (/mot de passe/i.test(c.parentElement.textContent)) c.removeAttribute('inputmode');
+  });
+  new MutationObserver(clavier).observe(app, { childList: true, subtree: true });
+  clavier();
+})();
 // Bouton « Installer Yebbi » sur l'accueil
 (() => {
   if (window.JC || navigator.standalone || matchMedia('(display-mode:standalone)').matches) return;
